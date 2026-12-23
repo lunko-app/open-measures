@@ -47,5 +47,30 @@
     "documents/values.py": "c23c161e1890c5277a27b322a8a3837c166c7c054991c872eb494757e745012b"
    }
   }
+ },
+ "permissions": {
+  "when": "2026-12-23T06:08:45Z",
+  "changed since the freeze": [],
+  "days": "6611386038c18c360edfc2301b577364a9fdcf7ad53257879a9d254745634902",
+  "first words": "862565a43cb87a01caa4084df154e9b4f41c6b1a625e588c31935af189f3c3d4",
+  "runs": "57a83eea7e26a10cbe43c2906d70b1ed5d46d7fd7e20c926eec6921b12c96675",
+  "code": {
+   "kit/backend.py": "587a5192ffcac3514da2b2236d8a70514e82d70f86bdc9e86843968b28d51648",
+   "permissions/FORMAT.md": "5278cc5a127e56e2d6fb512697ae71fbe5b002b80e19f4fcb4f123b07c6b5203",
+   "permissions/RULES.md": "aee752b92d17a3da348feb72ebf6f5959cbc8576c4caa265bae3ffac5cc1f1a0",
+   "permissions/RULES.uk.md": "b787454f7ab994db8aec8a9b63d04c6790cf64ca89ddcdb804ebb54dcdee5f4a",
+   "permissions/agent.py": "0403f4216e00071537561b77ce620fdbb8cd343b216a616ae1db4bd6d51699da",
+   "permissions/cases.jsonl": "0530f491afa6cc0d8dd7d4982e6e99d4bf5634307a18c4a71a8a28f8c2357650",
+   "permissions/checker.py": "5d0b86e7b74df13c3e34d847135788fc8dc2f312e31f551d3637a910ed777791",
+   "permissions/checker2.mjs": "4e32150c03ad17c08ada0a762c0887d6a19bcd0c126fba5b0454ed7974a8afaa",
+   "permissions/compare.py": "097b335cdf5c3f60f16f7cccf23bab0e80ee68117dd52b642a34cf787ec99212",
+   "permissions/prompts.py": "34e1311a689d558ea3d0edff677d04c3e669bded96530fce69827d766043f8e8",
+   "permissions/records.py": "373a4790f738f3e825f48b35f65ef93f99524514aa566a110cbd1d6502394599",
+   "permissions/runs.py": "1dc94611e3bbe270eaa0f5338739d5c0b961dc3157346c7d330d0966cc705b25",
+   "permissions/scenarios.py": "cddbdd58748d0b0d779f27dcde1b14daba73bf110bc9f67b2104f6c0d9626ca4",
+   "permissions/show.py": "edf810a671816aadb622890854293c503b2ee08be1ead057c68ece491589f290",
+   "permissions/words.py": "22bb1c2da0f1d7ca43766ce3787482aff9af4e6029e8d504a99b1e3e28ffee75",
+   "permissions/world.py": "70db0f15e3f437e2e7d80447dbfe7c7506d24dba0d49c865cbe55c3af172ca90"
+  }
  }
 }
