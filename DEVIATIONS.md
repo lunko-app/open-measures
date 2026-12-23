@@ -1,8 +1,7 @@
 # What was decided after the plan
 
 `PLAN.md` is not edited after its commit (2026-12-23 02:25 UTC). Everything decided or changed later stands here with the
-time (UTC) and the reason. A line says so when it was written after a look at an answer to a scored paper or run; no line
-does so far.
+time (UTC) and the reason. A line says so when it was written after a look at an answer to a scored paper or run.
 
 ## A · Papers, before any request to a model
 
@@ -70,3 +69,4 @@ anything before. Every start of `measure.py` says whether these parts are still 
 | 12-23 06:57 | A, practice, third round, and the way on | The words of `check` changed once more after the second round: the model compares kind by kind, gives the verdict last and may write 800 tokens. The third round asks only this question, both models, the same ten practice papers. The rule before its first answer: when for each model at least 9 of 10 answers can be read and at most one is cut off, the words stay and the scored run follows at once under the fingerprints of this commit. Otherwise nothing scored starts, the words change, and the fingerprints are taken anew. | The card is shared, and the scored run should not wait for a person between the two. |
 | 12-23 06:57 | A, rented cards | There every question counts for time, noisy or not: the load of the machine is part of the offer. The table of real bills shows hours paid, starts paid and starts that failed. | |
 | 12-23 07:07 | A, practice, third round, what came out | 10 of 10 answers of each model could be read, none was cut off: by the rule above the words stay. Contradictions found: 1 of 5 by E2B, 1 of 5 by E4B; false alarms 0 of 5 and 2 of 5. On most papers E2B wrote «немає» to all five kinds without comparing anything. | |
+| 12-23 08:46 | A, time and energy, one run only | Whoever owns this work asked for one run of what was begun and for no second one. So the last sentence of the line of 06:37 on time and energy is not carried out: with fewer than five quiet questions of a length the numbers stay empty, and nothing is timed again. | The computer builds other programs all day. Written after a look at one saved answer and at the notes on noise beside the first 220 answers of E2B, none of them quiet; no grade had been seen. |
