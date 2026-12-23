@@ -1,0 +1,6651 @@
+[
+ {
+  "paper": "invoice-accounting-short-clean",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "without number"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "pay_now: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-accounting-short-letters",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-accounting-long-clean",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "electronic signature strip",
+   "payment order sample"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-accounting-long-broken",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": true,
+  "state": "broken",
+  "vat": true,
+  "features": [],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "vat_sum: does not stand in the paper"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-service-short-clean",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two accounts"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-service-short-letters",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [],
+  "planted": 3,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "wrong",
+   "full_sum": "wrong",
+   "vat_status": "right",
+   "vat_sum": "invented",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 6,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "vat_sum: does not stand in the paper"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-service-long-clean",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two accounts"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "pay_now: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-service-long-broken",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "no code of the buyer",
+   "two accounts",
+   "without number"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-advance-short-clean",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "no code of the buyer"
+  ],
+  "planted": 3,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "wrong",
+   "full_sum": "wrong",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 7,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-advance-short-letters",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "no code of the buyer",
+   "rounding"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-advance-long-clean",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "rounding"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "invoice-advance-long-broken",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "no code of the buyer"
+  ],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-accounting-short-clean",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-accounting-short-broken",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "electronic signature strip"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-accounting-long-clean",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-accounting-long-letters",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [],
+  "planted": 3,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-short-clean",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "missing",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "period: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-short-broken",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "electronic signature strip"
+  ],
+  "planted": 3,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "missing",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "missing",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 7,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "period: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-long-clean",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": 5,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "missing",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "period: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-long-letters",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "missing",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "period: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-days-short-clean",
+  "kind": "act",
+  "form": "act-days",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "electronic signature strip"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-days-short-broken",
+  "kind": "act",
+  "form": "act-days",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-days-long-clean",
+  "kind": "act",
+  "form": "act-days",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "act-days-long-letters",
+  "kind": "act",
+  "form": "act-days",
+  "long": true,
+  "state": "letters",
+  "vat": false,
+  "features": [],
+  "planted": 4,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-claim-short-clean",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "an account that did not change"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-claim-short-letters",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "an account that did not change",
+   "two letter numbers"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-claim-long-clean",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "an account that did not change",
+   "empty places"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-claim-long-broken",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": true,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "an account that did not change",
+   "signed not by the director"
+  ],
+  "planted": 4,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [
+   "until: does not stand in the paper"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-change-short-clean",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "two dates of payment",
+   "two letter numbers"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-change-short-letters",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "two dates of payment",
+   "two letter numbers"
+  ],
+  "planted": 4,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [
+   "until: does not stand in the paper"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-change-long-clean",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two dates of payment",
+   "two letter numbers"
+  ],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-change-long-broken",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "empty places",
+   "old account beside the new one"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-mail-short-clean",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": 1,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [
+   "amount: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-mail-short-letters",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-mail-long-clean",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "wrong",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 6,
+  "filing": 7,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "letter-mail-long-broken",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": 4,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "wrong",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 6,
+  "filing": 7,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-supply-short-clean",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "price: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-supply-short-broken",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": false,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-supply-long-clean",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-supply-long-letters",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-services-short-clean",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-services-short-broken",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 4,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "valid_until: before the paper"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-services-long-clean",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-services-long-letters",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": true,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-amendment-short-clean",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "old and new values"
+  ],
+  "planted": 3,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "clause": "right",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 6,
+  "money": 6,
+  "filing_right": 6,
+  "filing": 6,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-amendment-short-broken",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": false,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "old and new values"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "clause": "right",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 6,
+  "money": 6,
+  "filing_right": 6,
+  "filing": 6,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-amendment-long-clean",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "old and new values"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "clause": "right",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 6,
+  "money": 6,
+  "filing_right": 6,
+  "filing": 6,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "contract-amendment-long-letters",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "old and new values"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "clause": "right",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 6,
+  "money": 6,
+  "filing_right": 6,
+  "filing": 6,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-letter-short-clean",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 5,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "missing",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "delivery_days: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-letter-short-letters",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "missing",
+   "delivery": "missing",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 7,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "delivery_days: empty",
+   "delivery: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-letter-long-clean",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-letter-long-broken",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "total: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-table-short-clean",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-table-short-letters",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 3,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "wrong",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "missing",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 7,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "delivery_days: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-table-long-clean",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 4,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "missing",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "delivery_days: empty",
+   "valid_until: does not stand in the paper"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-table-long-broken",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": true,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-variants-short-clean",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "several variants"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-variants-short-letters",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "several variants"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": true
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-variants-long-clean",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "several variants"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ },
+ {
+  "paper": "offer-variants-long-broken",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "several variants"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "total: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": false,
+   "answer": false,
+   "quote": false,
+   "right": false
+  },
+  "check": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": false,
+   "said": null,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": false,
+   "parts": {},
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "quote": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "check": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "absent": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   },
+   "write": {
+    "seconds": null,
+    "tokens_in": null,
+    "tokens_out": null,
+    "end": null,
+    "error": null,
+    "energy": null,
+    "busy": null
+   }
+  },
+  "asked": [
+   "fields"
+  ]
+ }
+]

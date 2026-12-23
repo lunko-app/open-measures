@@ -1,0 +1,37 @@
+{
+ "started": "2026-12-23T11:38:38Z",
+ "cold_starts": [
+  7.89,
+  9.67,
+  5.78
+ ],
+ "file": "gemma-4-E4B_q4_0-it.gguf",
+ "sha256": "676c35070db6dbe52f93e9c864ee0fba4eddea94b9c875d9cb10daff453fbaee",
+ "program": "llama.cpp version: 1.2.0-dev (build 13435, commit 0c93da0d7); built with Clang 22.1.8 for Windows x86_64",
+ "settings": "{\"context\": 8192, \"server options\": [\"--cache-ram\", \"0\", \"--reasoning\", \"off\", \"--reasoning-budget\", \"0\", \"--threads\", \"2\"], \"temperature\": 0.0, \"seed\": 1, \"requests at a time\": 1}",
+ "command": [
+  "llama-server.exe",
+  "--model",
+  "gemma-4-E4B_q4_0-it.gguf",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "50777",
+  "--ctx-size",
+  "8192",
+  "--parallel",
+  "1",
+  "--offline",
+  "--no-webui",
+  "--cache-ram",
+  "0",
+  "--reasoning",
+  "off",
+  "--reasoning-budget",
+  "0",
+  "--threads",
+  "2"
+ ],
+ "card": "NVIDIA GeForce GTX 1060 6GB",
+ "ended": "2026-12-23T12:31:51Z"
+}

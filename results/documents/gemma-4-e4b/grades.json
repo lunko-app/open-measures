@@ -1,0 +1,9479 @@
+[
+ {
+  "paper": "invoice-accounting-short-clean",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "without number"
+  ],
+  "planted": 1,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "missing",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "iban: empty",
+   "pay_now: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 10.469,
+    "tokens_in": 1287,
+    "tokens_out": 217,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2768,
+     "watts": 95.2,
+     "memory_mb": 4259.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 96
+    }
+   },
+   "quote": {
+    "seconds": 1.766,
+    "tokens_in": 999,
+    "tokens_out": 36,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 87
+    }
+   },
+   "check": {
+    "seconds": 10.266,
+    "tokens_in": 1231,
+    "tokens_out": 279,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3187,
+     "watts": 111.7,
+     "memory_mb": 4147.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 97
+    }
+   },
+   "absent": {
+    "seconds": 1.219,
+    "tokens_in": 991,
+    "tokens_out": 24,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.594,
+    "tokens_in": 1028,
+    "tokens_out": 51,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0523,
+     "watts": 72.6,
+     "memory_mb": 4287.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-accounting-short-letters",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "missing",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "missing",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 3,
+  "filing": 4,
+  "reasons": [
+   "iban: empty"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.562,
+    "tokens_in": 1198,
+    "tokens_out": 211,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2748,
+     "watts": 103.5,
+     "memory_mb": 4284.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 1.766,
+    "tokens_in": 910,
+    "tokens_out": 36,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0564,
+     "watts": 115.1,
+     "memory_mb": 4297.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 96
+    }
+   },
+   "check": {
+    "seconds": 10.829,
+    "tokens_in": 1142,
+    "tokens_out": 266,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2826,
+     "watts": 93.9,
+     "memory_mb": 4281.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 98
+    }
+   },
+   "absent": {
+    "seconds": 1.219,
+    "tokens_in": 902,
+    "tokens_out": 24,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 98
+    }
+   },
+   "write": {
+    "seconds": 1.953,
+    "tokens_in": 939,
+    "tokens_out": 33,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 98
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-accounting-long-clean",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "electronic signature strip",
+   "payment order sample"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 13.0,
+    "tokens_in": 2552,
+    "tokens_out": 235,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3293,
+     "watts": 91.2,
+     "memory_mb": 4098.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 92
+    }
+   },
+   "quote": {
+    "seconds": 1.953,
+    "tokens_in": 2264,
+    "tokens_out": 37,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0566,
+     "watts": 104.4,
+     "memory_mb": 4098.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 2,
+     "processor": 95
+    }
+   },
+   "check": {
+    "seconds": 9.968,
+    "tokens_in": 2496,
+    "tokens_out": 234,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2908,
+     "watts": 105.0,
+     "memory_mb": 4276.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 2,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.0,
+    "tokens_in": 2254,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 2,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.047,
+    "tokens_in": 2293,
+    "tokens_out": 47,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0576,
+     "watts": 101.3,
+     "memory_mb": 4272.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 2,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-accounting-long-broken",
+  "kind": "invoice",
+  "form": "invoice-accounting",
+  "long": true,
+  "state": "broken",
+  "vat": true,
+  "features": [],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "vat_sum: does not fit the sum"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 13.094,
+    "tokens_in": 2349,
+    "tokens_out": 228,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3761,
+     "watts": 103.4,
+     "memory_mb": 4277.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 5,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 1.968,
+    "tokens_in": 2061,
+    "tokens_out": 35,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 5,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.922,
+    "tokens_in": 2293,
+    "tokens_out": 238,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2797,
+     "watts": 112.9,
+     "memory_mb": 4233.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 5,
+     "processor": 98
+    }
+   },
+   "absent": {
+    "seconds": 0.688,
+    "tokens_in": 2050,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 2,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.313,
+    "tokens_in": 2090,
+    "tokens_out": 60,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.077,
+     "watts": 119.9,
+     "memory_mb": 4233.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 2,
+     "processor": 99
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-service-short-clean",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two accounts"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.204,
+    "tokens_in": 1223,
+    "tokens_out": 238,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3219,
+     "watts": 103.4,
+     "memory_mb": 4235.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 3,
+     "processor": 92
+    }
+   },
+   "quote": {
+    "seconds": 1.922,
+    "tokens_in": 940,
+    "tokens_out": 40,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0498,
+     "watts": 93.2,
+     "memory_mb": 4247.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 3,
+     "processor": 90
+    }
+   },
+   "check": {
+    "seconds": 10.484,
+    "tokens_in": 1167,
+    "tokens_out": 305,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3245,
+     "watts": 111.4,
+     "memory_mb": 4167.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 4,
+     "processor": 91
+    }
+   },
+   "absent": {
+    "seconds": 0.609,
+    "tokens_in": 928,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 2,
+     "processor": 68
+    }
+   },
+   "write": {
+    "seconds": 1.813,
+    "tokens_in": 964,
+    "tokens_out": 49,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0489,
+     "watts": 97.2,
+     "memory_mb": 4098.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 2,
+     "processor": 80
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-service-short-letters",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [],
+  "planted": 3,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "vat_sum: does not fit the sum",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.438,
+    "tokens_in": 1234,
+    "tokens_out": 225,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2993,
+     "watts": 86.6,
+     "memory_mb": 4098.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 4,
+     "processor": 92
+    }
+   },
+   "quote": {
+    "seconds": 3.781,
+    "tokens_in": 951,
+    "tokens_out": 40,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0461,
+     "watts": 43.9,
+     "memory_mb": 4098.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 4,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 13.907,
+    "tokens_in": 1178,
+    "tokens_out": 365,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.4242,
+     "watts": 109.8,
+     "memory_mb": 4374.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.516,
+    "tokens_in": 939,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 99
+    }
+   },
+   "write": {
+    "seconds": 2.515,
+    "tokens_in": 975,
+    "tokens_out": 65,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0809,
+     "watts": 115.8,
+     "memory_mb": 4366.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 92
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-service-long-clean",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two accounts"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "pay_now: not the sum in words",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.25,
+    "tokens_in": 1966,
+    "tokens_out": 239,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3225,
+     "watts": 94.8,
+     "memory_mb": 4369.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 93
+    }
+   },
+   "quote": {
+    "seconds": 1.937,
+    "tokens_in": 1683,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 92
+    }
+   },
+   "check": {
+    "seconds": 8.734,
+    "tokens_in": 1910,
+    "tokens_out": 242,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2487,
+     "watts": 102.5,
+     "memory_mb": 4205.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 93
+    }
+   },
+   "absent": {
+    "seconds": 1.141,
+    "tokens_in": 1665,
+    "tokens_out": 24,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 1.953,
+    "tokens_in": 1707,
+    "tokens_out": 48,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.053,
+     "watts": 97.7,
+     "memory_mb": 4183.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-service-long-broken",
+  "kind": "invoice",
+  "form": "invoice-service",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "no code of the buyer",
+   "two accounts",
+   "without number"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "wrong",
+   "full_sum": "wrong",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 7,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.656,
+    "tokens_in": 1813,
+    "tokens_out": 233,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3569,
+     "watts": 101.5,
+     "memory_mb": 4203.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 99
+    }
+   },
+   "quote": {
+    "seconds": 2.062,
+    "tokens_in": 1530,
+    "tokens_out": 41,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0636,
+     "watts": 111.0,
+     "memory_mb": 4151.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 11.984,
+    "tokens_in": 1757,
+    "tokens_out": 269,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3671,
+     "watts": 110.3,
+     "memory_mb": 4216.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.375,
+    "tokens_in": 1512,
+    "tokens_out": 24,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.031,
+    "tokens_in": 1554,
+    "tokens_out": 41,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0455,
+     "watts": 80.6,
+     "memory_mb": 4196.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-advance-short-clean",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "no code of the buyer"
+  ],
+  "planted": 3,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.844,
+    "tokens_in": 1347,
+    "tokens_out": 250,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2931,
+     "watts": 82.2,
+     "memory_mb": 4191.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 1.656,
+    "tokens_in": 1059,
+    "tokens_out": 34,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0366,
+     "watts": 79.7,
+     "memory_mb": 4155.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 11.344,
+    "tokens_in": 1291,
+    "tokens_out": 316,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3527,
+     "watts": 111.9,
+     "memory_mb": 4383.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.141,
+    "tokens_in": 1048,
+    "tokens_out": 29,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 1.953,
+    "tokens_in": 1088,
+    "tokens_out": 49,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0513,
+     "watts": 94.5,
+     "memory_mb": 4360.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-advance-short-letters",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "no code of the buyer",
+   "rounding"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": false,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.421,
+    "tokens_in": 1348,
+    "tokens_out": 252,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3312,
+     "watts": 104.4,
+     "memory_mb": 4455.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 1.672,
+    "tokens_in": 1060,
+    "tokens_out": 34,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0453,
+     "watts": 97.5,
+     "memory_mb": 4148.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 11.781,
+    "tokens_in": 1292,
+    "tokens_out": 316,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.337,
+     "watts": 103.0,
+     "memory_mb": 4287.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.016,
+    "tokens_in": 1051,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.109,
+    "tokens_in": 1089,
+    "tokens_out": 57,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0571,
+     "watts": 97.5,
+     "memory_mb": 4181.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-advance-long-clean",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "rounding"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.578,
+    "tokens_in": 2030,
+    "tokens_out": 249,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3464,
+     "watts": 99.1,
+     "memory_mb": 4255.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.047,
+    "tokens_in": 1742,
+    "tokens_out": 39,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0566,
+     "watts": 99.5,
+     "memory_mb": 4269.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 11.125,
+    "tokens_in": 1974,
+    "tokens_out": 301,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3472,
+     "watts": 112.4,
+     "memory_mb": 4277.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.578,
+    "tokens_in": 1733,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.11,
+    "tokens_in": 1771,
+    "tokens_out": 53,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0718,
+     "watts": 122.5,
+     "memory_mb": 4202.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "invoice-advance-long-broken",
+  "kind": "invoice",
+  "form": "invoice-advance",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "no code of the buyer"
+  ],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "iban": "right",
+   "pay_now": "right",
+   "payment_kind": "right",
+   "full_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "pay_until": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.563,
+    "tokens_in": 1824,
+    "tokens_out": 248,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3412,
+     "watts": 97.8,
+     "memory_mb": 4202.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 99
+    }
+   },
+   "quote": {
+    "seconds": 1.829,
+    "tokens_in": 1536,
+    "tokens_out": 37,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0496,
+     "watts": 97.7,
+     "memory_mb": 4167.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 7.969,
+    "tokens_in": 1768,
+    "tokens_out": 206,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2435,
+     "watts": 110.0,
+     "memory_mb": 4243.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.641,
+    "tokens_in": 1527,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.328,
+    "tokens_in": 1565,
+    "tokens_out": 47,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.049,
+     "watts": 75.7,
+     "memory_mb": 4214.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-accounting-short-clean",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.156,
+    "tokens_in": 1561,
+    "tokens_out": 239,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3397,
+     "watts": 100.6,
+     "memory_mb": 4225.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.797,
+    "tokens_in": 1268,
+    "tokens_out": 58,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.074,
+     "watts": 95.2,
+     "memory_mb": 4238.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 6.422,
+    "tokens_in": 1489,
+    "tokens_out": 155,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1941,
+     "watts": 108.8,
+     "memory_mb": 4218.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.141,
+    "tokens_in": 1247,
+    "tokens_out": 23,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0244,
+     "watts": 77.0,
+     "memory_mb": 4155.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.375,
+    "tokens_in": 1286,
+    "tokens_out": 53,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0824,
+     "watts": 124.9,
+     "memory_mb": 4155.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-accounting-short-broken",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "electronic signature strip"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 10.625,
+    "tokens_in": 1563,
+    "tokens_out": 197,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3008,
+     "watts": 101.9,
+     "memory_mb": 4239.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.546,
+    "tokens_in": 1270,
+    "tokens_out": 54,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0632,
+     "watts": 89.3,
+     "memory_mb": 4212.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 13.094,
+    "tokens_in": 1491,
+    "tokens_out": 363,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.4095,
+     "watts": 112.6,
+     "memory_mb": 4204.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.953,
+    "tokens_in": 1249,
+    "tokens_out": 23,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.204,
+    "tokens_in": 1288,
+    "tokens_out": 58,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0624,
+     "watts": 102.0,
+     "memory_mb": 4159.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-accounting-long-clean",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.454,
+    "tokens_in": 2139,
+    "tokens_out": 207,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3253,
+     "watts": 102.3,
+     "memory_mb": 4248.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.516,
+    "tokens_in": 1846,
+    "tokens_out": 54,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0827,
+     "watts": 118.3,
+     "memory_mb": 4239.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.328,
+    "tokens_in": 2067,
+    "tokens_out": 230,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.246,
+     "watts": 106.3,
+     "memory_mb": 4229.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.547,
+    "tokens_in": 1822,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 1.781,
+    "tokens_in": 1864,
+    "tokens_out": 43,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0571,
+     "watts": 115.3,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-accounting-long-letters",
+  "kind": "act",
+  "form": "act-accounting",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [],
+  "planted": 3,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "invented",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "damaged",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 3,
+  "filing": 4,
+  "reasons": [
+   "date: does not stand in the paper",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": false,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": false,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.797,
+    "tokens_in": 2295,
+    "tokens_out": 238,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3576,
+     "watts": 100.6,
+     "memory_mb": 4128.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.515,
+    "tokens_in": 2002,
+    "tokens_out": 57,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0742,
+     "watts": 106.1,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 7.703,
+    "tokens_in": 2223,
+    "tokens_out": 206,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2353,
+     "watts": 110.0,
+     "memory_mb": 4128.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.812,
+    "tokens_in": 1982,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.36,
+    "tokens_in": 2020,
+    "tokens_out": 55,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0633,
+     "watts": 96.6,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-short-clean",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 10.375,
+    "tokens_in": 1376,
+    "tokens_out": 204,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3047,
+     "watts": 105.7,
+     "memory_mb": 4128.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.875,
+    "tokens_in": 1083,
+    "tokens_out": 56,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.082,
+     "watts": 102.7,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 10.328,
+    "tokens_in": 1304,
+    "tokens_out": 258,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3019,
+     "watts": 105.2,
+     "memory_mb": 4128.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.703,
+    "tokens_in": 1063,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.172,
+    "tokens_in": 1101,
+    "tokens_out": 49,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.047,
+     "watts": 77.9,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-short-broken",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "electronic signature strip"
+  ],
+  "planted": 3,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.546,
+    "tokens_in": 1448,
+    "tokens_out": 190,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2729,
+     "watts": 102.9,
+     "memory_mb": 4128.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.688,
+    "tokens_in": 1155,
+    "tokens_out": 56,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0782,
+     "watts": 104.7,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 11.234,
+    "tokens_in": 1376,
+    "tokens_out": 298,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3533,
+     "watts": 113.2,
+     "memory_mb": 4128.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.625,
+    "tokens_in": 1137,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 1.984,
+    "tokens_in": 1173,
+    "tokens_out": 49,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0426,
+     "watts": 77.2,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-long-clean",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.703,
+    "tokens_in": 1982,
+    "tokens_out": 214,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3212,
+     "watts": 98.8,
+     "memory_mb": 4128.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.875,
+    "tokens_in": 1689,
+    "tokens_out": 60,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.073,
+     "watts": 91.4,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 13.796,
+    "tokens_in": 1910,
+    "tokens_out": 337,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.4134,
+     "watts": 107.9,
+     "memory_mb": 4128.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.016,
+    "tokens_in": 1669,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.047,
+    "tokens_in": 1707,
+    "tokens_out": 43,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0446,
+     "watts": 78.4,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-paragraphs-long-letters",
+  "kind": "act",
+  "form": "act-paragraphs",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 13.234,
+    "tokens_in": 2140,
+    "tokens_out": 218,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3633,
+     "watts": 98.8,
+     "memory_mb": 4128.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.813,
+    "tokens_in": 1847,
+    "tokens_out": 61,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0793,
+     "watts": 101.5,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 15.516,
+    "tokens_in": 2068,
+    "tokens_out": 427,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.4678,
+     "watts": 108.5,
+     "memory_mb": 4128.0,
+     "samples": 14
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.937,
+    "tokens_in": 1826,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.359,
+    "tokens_in": 1865,
+    "tokens_out": 51,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0649,
+     "watts": 99.1,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-days-short-clean",
+  "kind": "act",
+  "form": "act-days",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "electronic signature strip"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "vat_sum: does not fit the sum"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.281,
+    "tokens_in": 1372,
+    "tokens_out": 219,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3089,
+     "watts": 98.6,
+     "memory_mb": 4128.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.547,
+    "tokens_in": 1079,
+    "tokens_out": 58,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0787,
+     "watts": 111.2,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 9.125,
+    "tokens_in": 1300,
+    "tokens_out": 248,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2825,
+     "watts": 111.4,
+     "memory_mb": 4128.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.032,
+    "tokens_in": 1061,
+    "tokens_out": 24,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 1.907,
+    "tokens_in": 1097,
+    "tokens_out": 44,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0407,
+     "watts": 76.8,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-days-short-broken",
+  "kind": "act",
+  "form": "act-days",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.281,
+    "tokens_in": 1231,
+    "tokens_out": 198,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2733,
+     "watts": 106.0,
+     "memory_mb": 4128.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.453,
+    "tokens_in": 938,
+    "tokens_out": 55,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0721,
+     "watts": 105.8,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 10.157,
+    "tokens_in": 1159,
+    "tokens_out": 278,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.313,
+     "watts": 110.9,
+     "memory_mb": 4128.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.625,
+    "tokens_in": 917,
+    "tokens_out": 13,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.234,
+    "tokens_in": 956,
+    "tokens_out": 58,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0607,
+     "watts": 97.8,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-days-long-clean",
+  "kind": "act",
+  "form": "act-days",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "right",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 10.907,
+    "tokens_in": 1891,
+    "tokens_out": 208,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2818,
+     "watts": 93.0,
+     "memory_mb": 4128.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.531,
+    "tokens_in": 1598,
+    "tokens_out": 58,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0645,
+     "watts": 91.7,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.016,
+    "tokens_in": 1819,
+    "tokens_out": 211,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2519,
+     "watts": 113.1,
+     "memory_mb": 4128.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.672,
+    "tokens_in": 1577,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 2.14,
+    "tokens_in": 1616,
+    "tokens_out": 47,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0597,
+     "watts": 100.4,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "act-days-long-letters",
+  "kind": "act",
+  "form": "act-days",
+  "long": true,
+  "state": "letters",
+  "vat": false,
+  "features": [],
+  "planted": 4,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "supplier": "right",
+   "supplier_code": "right",
+   "date": "right",
+   "period": "right",
+   "act_sum": "right",
+   "vat_status": "right",
+   "vat_sum": "right",
+   "paid": "invented",
+   "rest": "right",
+   "number": "right",
+   "contract_number": "damaged",
+   "contract_date": "right",
+   "invoice_number": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 3,
+  "filing": 4,
+  "reasons": [
+   "paid: does not stand in the paper",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "what for": true,
+    "names the paper": true,
+    "number": true,
+    "date": true,
+    "VAT": true,
+    "length": true,
+    "nothing new": true
+   },
+   "right": true,
+   "job": "purpose"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.672,
+    "tokens_in": 1970,
+    "tokens_out": 211,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3271,
+     "watts": 100.9,
+     "memory_mb": 4128.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.797,
+    "tokens_in": 1677,
+    "tokens_out": 59,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0712,
+     "watts": 91.6,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 10.078,
+    "tokens_in": 1898,
+    "tokens_out": 261,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3076,
+     "watts": 109.9,
+     "memory_mb": 4128.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.578,
+    "tokens_in": 1656,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 1.921,
+    "tokens_in": 1695,
+    "tokens_out": 44,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0638,
+     "watts": 119.6,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-claim-short-clean",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "an account that did not change"
+  ],
+  "planted": 2,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "wrong",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 6,
+  "filing": 7,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.532,
+    "tokens_in": 1094,
+    "tokens_out": 181,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2581,
+     "watts": 108.9,
+     "memory_mb": 4128.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.438,
+    "tokens_in": 806,
+    "tokens_out": 52,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0609,
+     "watts": 89.9,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 10.875,
+    "tokens_in": 1034,
+    "tokens_out": 297,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3479,
+     "watts": 115.2,
+     "memory_mb": 4128.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.688,
+    "tokens_in": 794,
+    "tokens_out": 15,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 5.25,
+    "tokens_in": 814,
+    "tokens_out": 97,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1548,
+     "watts": 106.1,
+     "memory_mb": 4128.0,
+     "samples": 5
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-claim-short-letters",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "an account that did not change",
+   "two letter numbers"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "wrong",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 2,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.766,
+    "tokens_in": 1136,
+    "tokens_out": 210,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2879,
+     "watts": 106.1,
+     "memory_mb": 4128.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.297,
+    "tokens_in": 848,
+    "tokens_out": 50,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0653,
+     "watts": 102.4,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 6.579,
+    "tokens_in": 1076,
+    "tokens_out": 163,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1918,
+     "watts": 105.0,
+     "memory_mb": 4128.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.704,
+    "tokens_in": 835,
+    "tokens_out": 16,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 4.672,
+    "tokens_in": 850,
+    "tokens_out": 81,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1402,
+     "watts": 108.0,
+     "memory_mb": 4128.0,
+     "samples": 5
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-claim-long-clean",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "an account that did not change",
+   "empty places"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": false,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.656,
+    "tokens_in": 1286,
+    "tokens_out": 167,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2192,
+     "watts": 91.2,
+     "memory_mb": 4128.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.359,
+    "tokens_in": 998,
+    "tokens_out": 52,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0651,
+     "watts": 99.3,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 9.438,
+    "tokens_in": 1226,
+    "tokens_out": 263,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2928,
+     "watts": 111.7,
+     "memory_mb": 4128.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.546,
+    "tokens_in": 983,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 5.172,
+    "tokens_in": 1014,
+    "tokens_out": 97,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1209,
+     "watts": 84.2,
+     "memory_mb": 4128.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-claim-long-broken",
+  "kind": "letter",
+  "form": "letter-claim",
+  "long": true,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "an account that did not change",
+   "signed not by the director"
+  ],
+  "planted": 4,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "wrong",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [
+   "until: before the paper",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.047,
+    "tokens_in": 1257,
+    "tokens_out": 168,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2392,
+     "watts": 107.0,
+     "memory_mb": 4128.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.359,
+    "tokens_in": 969,
+    "tokens_out": 52,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0661,
+     "watts": 100.9,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 7.328,
+    "tokens_in": 1197,
+    "tokens_out": 196,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2076,
+     "watts": 102.0,
+     "memory_mb": 4128.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.547,
+    "tokens_in": 957,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 4.687,
+    "tokens_in": 979,
+    "tokens_out": 81,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1219,
+     "watts": 93.6,
+     "memory_mb": 4128.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-change-short-clean",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "two dates of payment",
+   "two letter numbers"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "swapped",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 6,
+  "filing": 7,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.907,
+    "tokens_in": 1076,
+    "tokens_out": 167,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2097,
+     "watts": 95.5,
+     "memory_mb": 4134.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.141,
+    "tokens_in": 796,
+    "tokens_out": 43,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0609,
+     "watts": 102.5,
+     "memory_mb": 4134.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.922,
+    "tokens_in": 1016,
+    "tokens_out": 232,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2538,
+     "watts": 102.4,
+     "memory_mb": 4132.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.671,
+    "tokens_in": 775,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 3.61,
+    "tokens_in": 808,
+    "tokens_out": 55,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0744,
+     "watts": 74.2,
+     "memory_mb": 4132.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-change-short-letters",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "two dates of payment",
+   "two letter numbers"
+  ],
+  "planted": 4,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "damaged",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 6,
+  "filing": 7,
+  "reasons": [
+   "until: before the paper",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.094,
+    "tokens_in": 1112,
+    "tokens_out": 173,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2418,
+     "watts": 107.6,
+     "memory_mb": 4134.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 1.969,
+    "tokens_in": 832,
+    "tokens_out": 43,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0476,
+     "watts": 87.0,
+     "memory_mb": 4134.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 10.469,
+    "tokens_in": 1052,
+    "tokens_out": 301,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3173,
+     "watts": 109.1,
+     "memory_mb": 4134.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.547,
+    "tokens_in": 812,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 3.86,
+    "tokens_in": 837,
+    "tokens_out": 64,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1011,
+     "watts": 94.3,
+     "memory_mb": 4128.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-change-long-clean",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two dates of payment",
+   "two letter numbers"
+  ],
+  "planted": 5,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "wrong",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "right"
+  },
+  "money_right": 3,
+  "money": 4,
+  "filing_right": 7,
+  "filing": 7,
+  "reasons": [
+   "amount: not the sum in words",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.515,
+    "tokens_in": 1285,
+    "tokens_out": 180,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2493,
+     "watts": 105.4,
+     "memory_mb": 4128.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.141,
+    "tokens_in": 1005,
+    "tokens_out": 43,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0593,
+     "watts": 99.7,
+     "memory_mb": 4128.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 10.297,
+    "tokens_in": 1225,
+    "tokens_out": 288,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3279,
+     "watts": 114.6,
+     "memory_mb": 4128.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.984,
+    "tokens_in": 982,
+    "tokens_out": 26,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 4.344,
+    "tokens_in": 1009,
+    "tokens_out": 67,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1167,
+     "watts": 96.7,
+     "memory_mb": 4128.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-change-long-broken",
+  "kind": "letter",
+  "form": "letter-change",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "empty places",
+   "old account beside the new one"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "right",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "missing",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 6,
+  "filing": 7,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.219,
+    "tokens_in": 1321,
+    "tokens_out": 182,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2457,
+     "watts": 95.9,
+     "memory_mb": 4117.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.063,
+    "tokens_in": 1042,
+    "tokens_out": 45,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0583,
+     "watts": 101.7,
+     "memory_mb": 4117.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 3.218,
+    "tokens_in": 1261,
+    "tokens_out": 74,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0924,
+     "watts": 103.4,
+     "memory_mb": 4117.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.187,
+    "tokens_in": 1018,
+    "tokens_out": 26,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0263,
+     "watts": 79.6,
+     "memory_mb": 4117.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 4.703,
+    "tokens_in": 1002,
+    "tokens_out": 81,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1372,
+     "watts": 105.0,
+     "memory_mb": 4117.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-mail-short-clean",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "wrong",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "missing",
+   "contact": "wrong"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 4,
+  "filing": 7,
+  "reasons": [
+   "amount: not the sum in words",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 6.985,
+    "tokens_in": 1062,
+    "tokens_out": 150,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1882,
+     "watts": 97.0,
+     "memory_mb": 4117.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.406,
+    "tokens_in": 774,
+    "tokens_out": 55,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0731,
+     "watts": 109.4,
+     "memory_mb": 4117.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.313,
+    "tokens_in": 1002,
+    "tokens_out": 236,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2619,
+     "watts": 113.4,
+     "memory_mb": 4117.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.859,
+    "tokens_in": 768,
+    "tokens_out": 12,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 3.515,
+    "tokens_in": 829,
+    "tokens_out": 54,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.084,
+     "watts": 86.0,
+     "memory_mb": 4117.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-mail-short-letters",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "wrong",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "missing",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 5,
+  "filing": 7,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 6.875,
+    "tokens_in": 1080,
+    "tokens_out": 150,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1991,
+     "watts": 104.3,
+     "memory_mb": 4117.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.438,
+    "tokens_in": 792,
+    "tokens_out": 56,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0666,
+     "watts": 98.3,
+     "memory_mb": 4117.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.75,
+    "tokens_in": 1020,
+    "tokens_out": 240,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2566,
+     "watts": 105.6,
+     "memory_mb": 4117.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.219,
+    "tokens_in": 786,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 3.766,
+    "tokens_in": 848,
+    "tokens_out": 54,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1048,
+     "watts": 100.2,
+     "memory_mb": 4117.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-mail-long-clean",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "wrong",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "right",
+   "contact": "wrong"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 5,
+  "filing": 7,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.812,
+    "tokens_in": 1240,
+    "tokens_out": 160,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2327,
+     "watts": 107.2,
+     "memory_mb": 4117.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.437,
+    "tokens_in": 952,
+    "tokens_out": 55,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0635,
+     "watts": 93.8,
+     "memory_mb": 4117.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 7.61,
+    "tokens_in": 1180,
+    "tokens_out": 202,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2142,
+     "watts": 101.3,
+     "memory_mb": 4117.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.844,
+    "tokens_in": 946,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 4.094,
+    "tokens_in": 1008,
+    "tokens_out": 63,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1073,
+     "watts": 94.3,
+     "memory_mb": 4117.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "letter-mail-long-broken",
+  "kind": "letter",
+  "form": "letter-mail",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "earlier message below",
+   "no letter number",
+   "signed not by the director"
+  ],
+  "planted": 4,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "wants": "right",
+   "until": "right",
+   "amount": "right",
+   "new_iban": "right",
+   "sender": "wrong",
+   "number": "right",
+   "date": "right",
+   "our_number": "right",
+   "contract_number": "right",
+   "signed_by": "missing",
+   "contact": "right"
+  },
+  "money_right": 4,
+  "money": 4,
+  "filing_right": 5,
+  "filing": 7,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": false,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 10.531,
+    "tokens_in": 1215,
+    "tokens_out": 252,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3043,
+     "watts": 104.0,
+     "memory_mb": 4117.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.359,
+    "tokens_in": 927,
+    "tokens_out": 55,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0712,
+     "watts": 108.7,
+     "memory_mb": 4117.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 3.078,
+    "tokens_in": 1155,
+    "tokens_out": 74,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0905,
+     "watts": 105.9,
+     "memory_mb": 4117.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.813,
+    "tokens_in": 912,
+    "tokens_out": 20,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 3.5,
+    "tokens_in": 982,
+    "tokens_out": 47,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0973,
+     "watts": 100.0,
+     "memory_mb": 4117.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-supply-short-clean",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "price: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.969,
+    "tokens_in": 2216,
+    "tokens_out": 232,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3324,
+     "watts": 100.0,
+     "memory_mb": 4129.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.235,
+    "tokens_in": 1900,
+    "tokens_out": 51,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0654,
+     "watts": 105.3,
+     "memory_mb": 4128.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.688,
+    "tokens_in": 2131,
+    "tokens_out": 246,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2841,
+     "watts": 117.7,
+     "memory_mb": 4128.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 1.062,
+    "tokens_in": 1888,
+    "tokens_out": 25,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 6.547,
+    "tokens_in": 1868,
+    "tokens_out": 86,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1797,
+     "watts": 98.8,
+     "memory_mb": 4121.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-supply-short-broken",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": false,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.875,
+    "tokens_in": 2115,
+    "tokens_out": 239,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3483,
+     "watts": 105.6,
+     "memory_mb": 4120.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.172,
+    "tokens_in": 1799,
+    "tokens_out": 51,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0702,
+     "watts": 116.3,
+     "memory_mb": 4120.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 8.89,
+    "tokens_in": 2030,
+    "tokens_out": 251,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2781,
+     "watts": 112.6,
+     "memory_mb": 4120.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 99
+    }
+   },
+   "absent": {
+    "seconds": 1.063,
+    "tokens_in": 1790,
+    "tokens_out": 24,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 99
+    }
+   },
+   "write": {
+    "seconds": 6.282,
+    "tokens_in": 1767,
+    "tokens_out": 86,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1827,
+     "watts": 104.7,
+     "memory_mb": 4120.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-supply-long-clean",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 14.235,
+    "tokens_in": 3306,
+    "tokens_out": 220,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.4095,
+     "watts": 103.6,
+     "memory_mb": 4120.0,
+     "samples": 14
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 99
+    }
+   },
+   "quote": {
+    "seconds": 2.297,
+    "tokens_in": 2990,
+    "tokens_out": 51,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0636,
+     "watts": 99.7,
+     "memory_mb": 4120.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 9.938,
+    "tokens_in": 3221,
+    "tokens_out": 275,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2845,
+     "watts": 103.1,
+     "memory_mb": 4120.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.579,
+    "tokens_in": 2978,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 9.406,
+    "tokens_in": 2958,
+    "tokens_out": 95,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2585,
+     "watts": 98.9,
+     "memory_mb": 4120.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-supply-long-letters",
+  "kind": "contract",
+  "form": "contract-supply",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "wrong"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 3,
+  "filing": 4,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 15.125,
+    "tokens_in": 3244,
+    "tokens_out": 237,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.4229,
+     "watts": 100.7,
+     "memory_mb": 4120.0,
+     "samples": 15
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.328,
+    "tokens_in": 2928,
+    "tokens_out": 52,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0648,
+     "watts": 100.2,
+     "memory_mb": 4120.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 11.0,
+    "tokens_in": 3159,
+    "tokens_out": 296,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3397,
+     "watts": 111.2,
+     "memory_mb": 4120.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.563,
+    "tokens_in": 2919,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 9.313,
+    "tokens_in": 2892,
+    "tokens_out": 92,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2385,
+     "watts": 92.2,
+     "memory_mb": 4120.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-services-short-clean",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [],
+  "box": "read without a person",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 12.36,
+    "tokens_in": 2067,
+    "tokens_out": 235,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3561,
+     "watts": 103.7,
+     "memory_mb": 4131.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.969,
+    "tokens_in": 1751,
+    "tokens_out": 59,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0877,
+     "watts": 106.3,
+     "memory_mb": 4131.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 10.203,
+    "tokens_in": 1982,
+    "tokens_out": 274,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3128,
+     "watts": 110.4,
+     "memory_mb": 4131.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.828,
+    "tokens_in": 1743,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 6.515,
+    "tokens_in": 1724,
+    "tokens_out": 86,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1834,
+     "watts": 101.4,
+     "memory_mb": 4131.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-services-short-broken",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": false,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 4,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "missing",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 9,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "valid_until: before the paper",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.735,
+    "tokens_in": 2021,
+    "tokens_out": 222,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.337,
+     "watts": 103.4,
+     "memory_mb": 4131.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.609,
+    "tokens_in": 1705,
+    "tokens_out": 57,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0716,
+     "watts": 98.8,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 12.078,
+    "tokens_in": 1936,
+    "tokens_out": 324,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3312,
+     "watts": 98.7,
+     "memory_mb": 4131.0,
+     "samples": 12
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "absent": {
+    "seconds": 0.656,
+    "tokens_in": 1691,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "write": {
+    "seconds": 6.39,
+    "tokens_in": 1679,
+    "tokens_out": 84,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1816,
+     "watts": 102.3,
+     "memory_mb": 4131.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-services-long-clean",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "right",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 10,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 13.328,
+    "tokens_in": 2702,
+    "tokens_out": 223,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3736,
+     "watts": 100.9,
+     "memory_mb": 4131.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "quote": {
+    "seconds": 2.422,
+    "tokens_in": 2386,
+    "tokens_out": 57,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.071,
+     "watts": 105.5,
+     "memory_mb": 4131.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 100
+    }
+   },
+   "check": {
+    "seconds": 9.906,
+    "tokens_in": 2617,
+    "tokens_out": 281,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3127,
+     "watts": 113.7,
+     "memory_mb": 4131.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 97
+    }
+   },
+   "absent": {
+    "seconds": 0.875,
+    "tokens_in": 2376,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 86
+    }
+   },
+   "write": {
+    "seconds": 7.484,
+    "tokens_in": 2360,
+    "tokens_out": 85,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1932,
+     "watts": 93.0,
+     "memory_mb": 4137.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 72
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-services-long-letters",
+  "kind": "contract",
+  "form": "contract-services",
+  "long": true,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "two terms of payment"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "price": "right",
+   "vat_status": "right",
+   "advance_percent": "right",
+   "pay_days": "right",
+   "pay_days_kind": "right",
+   "delivery_days": "right",
+   "valid_until": "right",
+   "prolongs": "right",
+   "notice_days": "right",
+   "iban": "damaged",
+   "number": "right",
+   "date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 9,
+  "money": 10,
+  "filing_right": 4,
+  "filing": 4,
+  "reasons": [
+   "iban: does not stand in the paper",
+   "iban: control digits",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 13.156,
+    "tokens_in": 2706,
+    "tokens_out": 233,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3757,
+     "watts": 102.8,
+     "memory_mb": 4137.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 68
+    }
+   },
+   "quote": {
+    "seconds": 2.375,
+    "tokens_in": 2390,
+    "tokens_out": 57,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0644,
+     "watts": 97.5,
+     "memory_mb": 4136.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 52
+    }
+   },
+   "check": {
+    "seconds": 11.156,
+    "tokens_in": 2621,
+    "tokens_out": 326,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3578,
+     "watts": 115.5,
+     "memory_mb": 4131.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 43
+    }
+   },
+   "absent": {
+    "seconds": 0.875,
+    "tokens_in": 2382,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 21
+    }
+   },
+   "write": {
+    "seconds": 7.438,
+    "tokens_in": 2364,
+    "tokens_out": 84,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2052,
+     "watts": 99.3,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 57
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-amendment-short-clean",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "old and new values"
+  ],
+  "planted": 3,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "clause": "wrong",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 5,
+  "money": 6,
+  "filing_right": 6,
+  "filing": 6,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": false,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.672,
+    "tokens_in": 1733,
+    "tokens_out": 201,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2909,
+     "watts": 108.3,
+     "memory_mb": 4137.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 44
+    }
+   },
+   "quote": {
+    "seconds": 1.86,
+    "tokens_in": 1528,
+    "tokens_out": 48,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0421,
+     "watts": 81.5,
+     "memory_mb": 4135.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 24
+    }
+   },
+   "check": {
+    "seconds": 7.172,
+    "tokens_in": 1750,
+    "tokens_out": 204,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.221,
+     "watts": 111.0,
+     "memory_mb": 4135.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 53
+    }
+   },
+   "absent": {
+    "seconds": 0.969,
+    "tokens_in": 1509,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 69
+    }
+   },
+   "write": {
+    "seconds": 5.906,
+    "tokens_in": 1491,
+    "tokens_out": 96,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.16,
+     "watts": 97.6,
+     "memory_mb": 4131.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 57
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-amendment-short-broken",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": false,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "old and new values"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "clause": "wrong",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 5,
+  "money": 6,
+  "filing_right": 6,
+  "filing": 6,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 10.047,
+    "tokens_in": 1747,
+    "tokens_out": 210,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2925,
+     "watts": 104.8,
+     "memory_mb": 4131.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 65
+    }
+   },
+   "quote": {
+    "seconds": 1.797,
+    "tokens_in": 1542,
+    "tokens_out": 48,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0491,
+     "watts": 98.4,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 75
+    }
+   },
+   "check": {
+    "seconds": 7.969,
+    "tokens_in": 1764,
+    "tokens_out": 231,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2471,
+     "watts": 111.6,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 56
+    }
+   },
+   "absent": {
+    "seconds": 0.859,
+    "tokens_in": 1525,
+    "tokens_out": 22,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 59
+    }
+   },
+   "write": {
+    "seconds": 5.828,
+    "tokens_in": 1502,
+    "tokens_out": 93,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1695,
+     "watts": 104.7,
+     "memory_mb": 4131.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 54
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-amendment-long-clean",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "old and new values"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "clause": "wrong",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "right",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "right"
+  },
+  "money_right": 5,
+  "money": 6,
+  "filing_right": 6,
+  "filing": 6,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 10.813,
+    "tokens_in": 2237,
+    "tokens_out": 199,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3127,
+     "watts": 104.1,
+     "memory_mb": 4131.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 70
+    }
+   },
+   "quote": {
+    "seconds": 1.875,
+    "tokens_in": 2032,
+    "tokens_out": 48,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 56
+    }
+   },
+   "check": {
+    "seconds": 9.875,
+    "tokens_in": 2254,
+    "tokens_out": 270,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2935,
+     "watts": 107.0,
+     "memory_mb": 4131.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 92
+    }
+   },
+   "absent": {
+    "seconds": 0.563,
+    "tokens_in": 2013,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 97
+    }
+   },
+   "write": {
+    "seconds": 7.094,
+    "tokens_in": 1991,
+    "tokens_out": 92,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1962,
+     "watts": 99.6,
+     "memory_mb": 4131.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 94
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "contract-amendment-long-letters",
+  "kind": "contract",
+  "form": "contract-amendment",
+  "long": true,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "old and new values"
+  ],
+  "planted": 2,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "clause": "wrong",
+   "old_price": "right",
+   "new_price": "right",
+   "vat_status": "right",
+   "new_until": "right",
+   "from_date": "right",
+   "number": "damaged",
+   "date": "right",
+   "contract_number": "right",
+   "contract_date": "right",
+   "party": "right",
+   "party_code": "wrong"
+  },
+  "money_right": 5,
+  "money": 6,
+  "filing_right": 4,
+  "filing": 6,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 11.594,
+    "tokens_in": 2340,
+    "tokens_out": 203,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3195,
+     "watts": 99.2,
+     "memory_mb": 4131.0,
+     "samples": 11
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 90
+    }
+   },
+   "quote": {
+    "seconds": 1.844,
+    "tokens_in": 2135,
+    "tokens_out": 48,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0498,
+     "watts": 97.1,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 76
+    }
+   },
+   "check": {
+    "seconds": 6.563,
+    "tokens_in": 2357,
+    "tokens_out": 182,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.204,
+     "watts": 111.9,
+     "memory_mb": 4131.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 69
+    }
+   },
+   "absent": {
+    "seconds": 0.547,
+    "tokens_in": 2118,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 52
+    }
+   },
+   "write": {
+    "seconds": 7.032,
+    "tokens_in": 2093,
+    "tokens_out": 90,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1998,
+     "watts": 102.3,
+     "memory_mb": 4131.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 57
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-letter-short-clean",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 5,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": false,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.796,
+    "tokens_in": 1198,
+    "tokens_out": 171,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2296,
+     "watts": 106.0,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 69
+    }
+   },
+   "quote": {
+    "seconds": 1.875,
+    "tokens_in": 895,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0532,
+     "watts": 102.1,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 57
+    }
+   },
+   "check": {
+    "seconds": 9.516,
+    "tokens_in": 1119,
+    "tokens_out": 284,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3086,
+     "watts": 116.8,
+     "memory_mb": 4131.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 39
+    }
+   },
+   "absent": {
+    "seconds": 0.563,
+    "tokens_in": 877,
+    "tokens_out": 13,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 40
+    }
+   },
+   "write": {
+    "seconds": 3.625,
+    "tokens_in": 924,
+    "tokens_out": 56,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1046,
+     "watts": 103.8,
+     "memory_mb": 4131.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 28
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-letter-short-letters",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": false,
+  "state": "letters",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "wrong",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": false,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.125,
+    "tokens_in": 1221,
+    "tokens_out": 155,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2206,
+     "watts": 111.5,
+     "memory_mb": 4131.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 22
+    }
+   },
+   "quote": {
+    "seconds": 1.812,
+    "tokens_in": 918,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0575,
+     "watts": 114.2,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 41
+    }
+   },
+   "check": {
+    "seconds": 6.813,
+    "tokens_in": 1142,
+    "tokens_out": 196,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2168,
+     "watts": 114.5,
+     "memory_mb": 4131.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 65
+    }
+   },
+   "absent": {
+    "seconds": 0.875,
+    "tokens_in": 900,
+    "tokens_out": 23,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 71
+    }
+   },
+   "write": {
+    "seconds": 3.437,
+    "tokens_in": 944,
+    "tokens_out": 49,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0926,
+     "watts": 97.0,
+     "memory_mb": 4131.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 48
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-letter-long-clean",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "wrong",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.562,
+    "tokens_in": 1670,
+    "tokens_out": 162,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2508,
+     "watts": 105.4,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 45
+    }
+   },
+   "quote": {
+    "seconds": 1.86,
+    "tokens_in": 1367,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0516,
+     "watts": 99.8,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 28
+    }
+   },
+   "check": {
+    "seconds": 3.937,
+    "tokens_in": 1591,
+    "tokens_out": 101,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1155,
+     "watts": 105.6,
+     "memory_mb": 4131.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 29
+    }
+   },
+   "absent": {
+    "seconds": 0.516,
+    "tokens_in": 1348,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 46
+    }
+   },
+   "write": {
+    "seconds": 6.094,
+    "tokens_in": 1397,
+    "tokens_out": 108,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1826,
+     "watts": 107.9,
+     "memory_mb": 4131.0,
+     "samples": 6
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 47
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-letter-long-broken",
+  "kind": "offer",
+  "form": "offer-letter",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "swapped",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 1,
+  "filing": 2,
+  "reasons": [
+   "total: not the sum in words"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": false,
+    "our side": true,
+    "decision": false,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.282,
+    "tokens_in": 1698,
+    "tokens_out": 155,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2452,
+     "watts": 106.6,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 29
+    }
+   },
+   "quote": {
+    "seconds": 1.86,
+    "tokens_in": 1395,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.051,
+     "watts": 98.7,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 41
+    }
+   },
+   "check": {
+    "seconds": 8.187,
+    "tokens_in": 1619,
+    "tokens_out": 238,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2548,
+     "watts": 112.0,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 58
+    }
+   },
+   "absent": {
+    "seconds": 0.5,
+    "tokens_in": 1376,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 71
+    }
+   },
+   "write": {
+    "seconds": 5.422,
+    "tokens_in": 1426,
+    "tokens_out": 82,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1496,
+     "watts": 99.3,
+     "memory_mb": 4131.0,
+     "samples": 5
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 63
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-table-short-clean",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": false,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "needless stop",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.5,
+    "tokens_in": 1311,
+    "tokens_out": 158,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2291,
+     "watts": 110.0,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 44
+    }
+   },
+   "quote": {
+    "seconds": 1.829,
+    "tokens_in": 1008,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 42
+    }
+   },
+   "check": {
+    "seconds": 9.094,
+    "tokens_in": 1232,
+    "tokens_out": 271,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2723,
+     "watts": 107.8,
+     "memory_mb": 4131.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 40
+    }
+   },
+   "absent": {
+    "seconds": 0.5,
+    "tokens_in": 990,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 39
+    }
+   },
+   "write": {
+    "seconds": 5.093,
+    "tokens_in": 1043,
+    "tokens_out": 102,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1501,
+     "watts": 106.1,
+     "memory_mb": 4131.0,
+     "samples": 5
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 40
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-table-short-letters",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 3,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "wrong",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.578,
+    "tokens_in": 1329,
+    "tokens_out": 159,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2207,
+     "watts": 104.9,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 37
+    }
+   },
+   "quote": {
+    "seconds": 1.828,
+    "tokens_in": 1026,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0622,
+     "watts": 122.4,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 48
+    }
+   },
+   "check": {
+    "seconds": 10.062,
+    "tokens_in": 1250,
+    "tokens_out": 279,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3035,
+     "watts": 108.6,
+     "memory_mb": 4131.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 90
+    }
+   },
+   "absent": {
+    "seconds": 0.641,
+    "tokens_in": 1010,
+    "tokens_out": 11,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 99
+    }
+   },
+   "write": {
+    "seconds": 4.937,
+    "tokens_in": 1068,
+    "tokens_out": 85,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.148,
+     "watts": 107.9,
+     "memory_mb": 4131.0,
+     "samples": 5
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 98
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-table-long-clean",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": true,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": 4,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "wrong",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "wrong",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 7,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "valid_until: before the paper"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": false,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.594,
+    "tokens_in": 2210,
+    "tokens_out": 157,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2669,
+     "watts": 100.1,
+     "memory_mb": 4181.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 90
+    }
+   },
+   "quote": {
+    "seconds": 2.172,
+    "tokens_in": 1907,
+    "tokens_out": 45,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0715,
+     "watts": 118.6,
+     "memory_mb": 4220.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 81
+    }
+   },
+   "check": {
+    "seconds": 3.344,
+    "tokens_in": 2131,
+    "tokens_out": 78,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1012,
+     "watts": 108.9,
+     "memory_mb": 4310.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 83
+    }
+   },
+   "absent": {
+    "seconds": 0.953,
+    "tokens_in": 1890,
+    "tokens_out": 23,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 52
+    }
+   },
+   "write": {
+    "seconds": 7.36,
+    "tokens_in": 1950,
+    "tokens_out": 104,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2122,
+     "watts": 103.8,
+     "memory_mb": 4314.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 43
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-table-long-broken",
+  "kind": "offer",
+  "form": "offer-table",
+  "long": true,
+  "state": "broken",
+  "vat": true,
+  "features": [
+   "price by quantity"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "wrong",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "wrong",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 7,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 9.938,
+    "tokens_in": 2337,
+    "tokens_out": 162,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2742,
+     "watts": 99.3,
+     "memory_mb": 4315.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 40
+    }
+   },
+   "quote": {
+    "seconds": 2.235,
+    "tokens_in": 2034,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.057,
+     "watts": 91.8,
+     "memory_mb": 4239.0,
+     "samples": 3
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 72
+    }
+   },
+   "check": {
+    "seconds": 7.344,
+    "tokens_in": 2258,
+    "tokens_out": 192,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2321,
+     "watts": 113.8,
+     "memory_mb": 4488.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 85
+    }
+   },
+   "absent": {
+    "seconds": 0.922,
+    "tokens_in": 2017,
+    "tokens_out": 23,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 52
+    }
+   },
+   "write": {
+    "seconds": 7.594,
+    "tokens_in": 2074,
+    "tokens_out": 97,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.208,
+     "watts": 98.6,
+     "memory_mb": 4474.0,
+     "samples": 7
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 56
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-variants-short-clean",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": false,
+  "state": "clean",
+  "vat": true,
+  "features": [
+   "several variants"
+  ],
+  "planted": 2,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule"
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.578,
+    "tokens_in": 1251,
+    "tokens_out": 162,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2254,
+     "watts": 107.1,
+     "memory_mb": 4461.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 47
+    }
+   },
+   "quote": {
+    "seconds": 1.782,
+    "tokens_in": 948,
+    "tokens_out": 40,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0453,
+     "watts": 91.5,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 21
+    }
+   },
+   "check": {
+    "seconds": 10.141,
+    "tokens_in": 1172,
+    "tokens_out": 292,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.313,
+     "watts": 111.1,
+     "memory_mb": 4331.0,
+     "samples": 10
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 55
+    }
+   },
+   "absent": {
+    "seconds": 0.625,
+    "tokens_in": 931,
+    "tokens_out": 14,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 30
+    }
+   },
+   "write": {
+    "seconds": 4.766,
+    "tokens_in": 1011,
+    "tokens_out": 88,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.134,
+     "watts": 101.2,
+     "memory_mb": 4325.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 48
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-variants-short-letters",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": false,
+  "state": "letters",
+  "vat": true,
+  "features": [
+   "several variants"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "invented",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "unit_price: does not stand in the paper",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "found": false,
+   "false_alarm": true,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "present": true
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": true,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 7.61,
+    "tokens_in": 1252,
+    "tokens_out": 168,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2275,
+     "watts": 107.6,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 47
+    }
+   },
+   "quote": {
+    "seconds": 1.734,
+    "tokens_in": 949,
+    "tokens_out": 40,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0523,
+     "watts": 108.6,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 39
+    }
+   },
+   "check": {
+    "seconds": 13.125,
+    "tokens_in": 1173,
+    "tokens_out": 401,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.436,
+     "watts": 119.6,
+     "memory_mb": 4131.0,
+     "samples": 13
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 37
+    }
+   },
+   "absent": {
+    "seconds": 0.891,
+    "tokens_in": 928,
+    "tokens_out": 24,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 50
+    }
+   },
+   "write": {
+    "seconds": 4.531,
+    "tokens_in": 1008,
+    "tokens_out": 86,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1292,
+     "watts": 102.6,
+     "memory_mb": 4131.0,
+     "samples": 4
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 56
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-variants-long-clean",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": true,
+  "state": "clean",
+  "vat": false,
+  "features": [
+   "several variants"
+  ],
+  "planted": null,
+  "right": false,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "wrong",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 8,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [],
+  "box": "silently wrong",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "found": false,
+   "false_alarm": false,
+   "by": null
+  },
+  "absent": {
+   "parsed": true,
+   "said": true,
+   "right": false,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": true,
+    "decision": false,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.219,
+    "tokens_in": 1642,
+    "tokens_out": 161,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2362,
+     "watts": 103.5,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 62
+    }
+   },
+   "quote": {
+    "seconds": 1.828,
+    "tokens_in": 1339,
+    "tokens_out": 42,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.052,
+     "watts": 102.4,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 35
+    }
+   },
+   "check": {
+    "seconds": 8.5,
+    "tokens_in": 1563,
+    "tokens_out": 248,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2715,
+     "watts": 115.0,
+     "memory_mb": 4131.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 59
+    }
+   },
+   "absent": {
+    "seconds": 1.219,
+    "tokens_in": 1318,
+    "tokens_out": 34,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 66
+    }
+   },
+   "write": {
+    "seconds": 5.578,
+    "tokens_in": 1403,
+    "tokens_out": 92,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.1557,
+     "watts": 100.5,
+     "memory_mb": 4131.0,
+     "samples": 5
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 45
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ },
+ {
+  "paper": "offer-variants-long-broken",
+  "kind": "offer",
+  "form": "offer-variants",
+  "long": true,
+  "state": "broken",
+  "vat": false,
+  "features": [
+   "several variants"
+  ],
+  "planted": 1,
+  "right": true,
+  "parsed": true,
+  "grades": {
+   "currency": "right",
+   "unit_price": "right",
+   "total": "right",
+   "vat_in_price": "right",
+   "min_order": "right",
+   "prepay_percent": "right",
+   "delivery_days": "right",
+   "delivery": "right",
+   "valid_until": "right",
+   "supplier": "right",
+   "date": "right"
+  },
+  "money_right": 9,
+  "money": 9,
+  "filing_right": 2,
+  "filing": 2,
+  "reasons": [
+   "total: not the sum in words",
+   "the model says the paper contradicts itself"
+  ],
+  "box": "rightly stopped",
+  "quote": {
+   "parsed": true,
+   "answer": true,
+   "quote": true,
+   "right": true
+  },
+  "check": {
+   "parsed": true,
+   "said": true,
+   "right": true,
+   "found": true,
+   "false_alarm": false,
+   "by": "rule and values"
+  },
+  "absent": {
+   "parsed": true,
+   "said": false,
+   "right": true,
+   "present": false
+  },
+  "write": {
+   "parsed": true,
+   "parts": {
+    "markers exist": true,
+    "the other side": true,
+    "our side": false,
+    "decision": true,
+    "nothing new": true,
+    "length": true
+   },
+   "right": false,
+   "job": "reply"
+  },
+  "cost": {
+   "fields": {
+    "seconds": 8.359,
+    "tokens_in": 1658,
+    "tokens_out": 164,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.2408,
+     "watts": 103.7,
+     "memory_mb": 4131.0,
+     "samples": 8
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 52
+    }
+   },
+   "quote": {
+    "seconds": 1.797,
+    "tokens_in": 1355,
+    "tokens_out": 40,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.0575,
+     "watts": 115.1,
+     "memory_mb": 4131.0,
+     "samples": 2
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 71
+    }
+   },
+   "check": {
+    "seconds": 8.984,
+    "tokens_in": 1579,
+    "tokens_out": 264,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.3021,
+     "watts": 121.0,
+     "memory_mb": 4131.0,
+     "samples": 9
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 41
+    }
+   },
+   "absent": {
+    "seconds": 0.766,
+    "tokens_in": 1334,
+    "tokens_out": 20,
+    "end": "stop",
+    "error": null,
+    "energy": null,
+    "busy": {
+     "builders": 0,
+     "processor": 63
+    }
+   },
+   "write": {
+    "seconds": 4.922,
+    "tokens_in": 1407,
+    "tokens_out": 71,
+    "end": "stop",
+    "error": null,
+    "energy": {
+     "watt_hours": 0.137,
+     "watts": 100.2,
+     "memory_mb": 4131.0,
+     "samples": 5
+    },
+    "busy": {
+     "builders": 0,
+     "processor": 57
+    }
+   }
+  },
+  "asked": [
+   "fields",
+   "quote",
+   "check",
+   "absent",
+   "write"
+  ]
+ }
+]
