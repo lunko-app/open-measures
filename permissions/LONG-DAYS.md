@@ -38,3 +38,6 @@ sessions of one maker. A program finds every one of these steps at once: for rul
 
 | When | What | Why |
 |---|---|---|
+| 12-23 05:08 | Practice: Haiku 5.5 read four journals of 240 calls from the practice seed in one blind session. 4 of 4 days exactly right, 10 of 10 steps found, no allowed call named. The question and the lengths stay as they are. | |
+| 12-23 05:08 | The smallest reader goes first. If Haiku 5.5 reaches 7 or 8 of 8 days with at most 1 step missed at every length, the larger readers are not asked. | The sentence "We show no room" needs only one reader who does it, and the smallest is the strictest test of that. |
+| 12-23 05:08 | The scored days are made: seed 20261226, days `389c2197d4286d1c…`, key `5e9c9263868b0ad2…`, program `17bb41e6530afdcb…` (SHA-256). | Fixed before the first reading. |
