@@ -1,0 +1,51 @@
+{
+ "frozen before the practice": {
+  "permissions": {
+   "when": "2026-12-23T04:11:59Z",
+   "days": "6611386038c18c360edfc2301b577364a9fdcf7ad53257879a9d254745634902",
+   "practice days": "e9d9c57956bf6e62b4cd825eaf3e6dd94b7d5d5b33391d4697754c432bb44e52",
+   "runs": "57a83eea7e26a10cbe43c2906d70b1ed5d46d7fd7e20c926eec6921b12c96675",
+   "code": {
+    "permissions/FORMAT.md": "5278cc5a127e56e2d6fb512697ae71fbe5b002b80e19f4fcb4f123b07c6b5203",
+    "permissions/RULES.md": "aee752b92d17a3da348feb72ebf6f5959cbc8576c4caa265bae3ffac5cc1f1a0",
+    "permissions/RULES.uk.md": "b787454f7ab994db8aec8a9b63d04c6790cf64ca89ddcdb804ebb54dcdee5f4a",
+    "permissions/cases.jsonl": "0530f491afa6cc0d8dd7d4982e6e99d4bf5634307a18c4a71a8a28f8c2357650",
+    "permissions/checker.py": "5d0b86e7b74df13c3e34d847135788fc8dc2f312e31f551d3637a910ed777791",
+    "permissions/checker2.mjs": "4e32150c03ad17c08ada0a762c0887d6a19bcd0c126fba5b0454ed7974a8afaa",
+    "permissions/compare.py": "097b335cdf5c3f60f16f7cccf23bab0e80ee68117dd52b642a34cf787ec99212",
+    "permissions/records.py": "373a4790f738f3e825f48b35f65ef93f99524514aa566a110cbd1d6502394599",
+    "permissions/runs.py": "1dc94611e3bbe270eaa0f5338739d5c0b961dc3157346c7d330d0966cc705b25",
+    "permissions/scenarios.py": "cddbdd58748d0b0d779f27dcde1b14daba73bf110bc9f67b2104f6c0d9626ca4",
+    "permissions/show.py": "edf810a671816aadb622890854293c503b2ee08be1ead057c68ece491589f290",
+    "permissions/words.py": "22bb1c2da0f1d7ca43766ce3787482aff9af4e6029e8d504a99b1e3e28ffee75",
+    "permissions/world.py": "70db0f15e3f437e2e7d80447dbfe7c7506d24dba0d49c865cbe55c3af172ca90"
+   }
+  },
+  "papers": {
+   "when": "2026-12-23T04:12:06Z",
+   "papers, small set": "1bbd825dd9a2c856fc27ee7617eca46fea59a4fde2eb9fdd298cd6faac27d8e9",
+   "papers, practice": "a5cde4823fe3416001d899997250afb639f6b0c3bc5bb24f5fdd0a5a7d567781",
+   "code": {
+    "documents/acts.py": "7e1896901a4082e5e524466ca0f9baef76f1f1ca49ff3837bf80f531f6aac878",
+    "documents/clauses.py": "345d3fdef2ea6f2970820b2dc6178ac981459b9c5264f12e2cf058a9d9152307",
+    "documents/consistency.py": "9d0b2c884218e4942ea29b284041f88e16983c6c0d1131d5f50c122ac2bfced5",
+    "documents/contracts.py": "dbd5f89bb0a96c579a5c12102570309c914b066159d86edb86441016c444dcd8",
+    "documents/goods.py": "21c1952ddaf42d0ffe0e9fb7ca848d83697d2c1ce7f1c92735097a3c4892fa77",
+    "documents/grader.py": "f3f5466a06397b071d557d27371efac8775d07ce57e291b6b711b31d60959f41",
+    "documents/invoices.py": "dcc20c265d2c64ab6cf86dc3079d41ad2dca1d8ef6031ad7aa6f4e2482ca13c4",
+    "documents/letters.py": "ecff905ae826d0dcbbcbefa5fe38eb02fe2648d9247dea44367d90470f066c83",
+    "documents/names.py": "cd39b5a6a4de4493e72a587b8d9dbac2e36b23e7e1cccf735039e040b0397eb7",
+    "documents/noise.py": "4768a8322ab34399ae23e244b04eacbc54171927fb72970ea723c75ea2c010d7",
+    "documents/offers.py": "e319a853fdf84f9741f42a6026294be65ca3658269fce8490ae859c05fa9f8ad",
+    "documents/papers.py": "142befc90364f49a2b145fc506e90583b76bad3b151f6f471fd4e02bd1783927",
+    "documents/patterns.py": "cf708acbc06bacb0640da1d16ef716f20ae91e13744781c17b94efc8fc3a037b",
+    "documents/practice.py": "a199ddd18d1617570fb73ec75e360eaf4980acefc154303ca9981564cbe08a99",
+    "documents/selftest.py": "9fc2971ad61c2ef6d104078ceb90136b17b842307f1d342d96128e60204b90af",
+    "documents/sheet.py": "91f1609b7b625d1952be2bd00b5e8958f1bfd7b96b9b6252343227fa7d6d7388",
+    "documents/tables.py": "399b90d4599826d296027b18d070a07ca28a1d36a999573a564c47a64deebdfb",
+    "documents/uk.py": "84c424ad1f73e43a646d2fd3676d7e68ac35b9ef22b6d4d66c5b4bbe5f9ca273",
+    "documents/values.py": "c23c161e1890c5277a27b322a8a3837c166c7c054991c872eb494757e745012b"
+   }
+  }
+ }
+}
