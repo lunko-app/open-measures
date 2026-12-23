@@ -72,5 +72,104 @@
    "permissions/words.py": "22bb1c2da0f1d7ca43766ce3787482aff9af4e6029e8d504a99b1e3e28ffee75",
    "permissions/world.py": "70db0f15e3f437e2e7d80447dbfe7c7506d24dba0d49c865cbe55c3af172ca90"
   }
+ },
+ "papers": {
+  "when": "2026-12-23T06:57:04Z",
+  "changed since the freeze": [],
+  "papers, small set": "1bbd825dd9a2c856fc27ee7617eca46fea59a4fde2eb9fdd298cd6faac27d8e9",
+  "papers, practice": "a5cde4823fe3416001d899997250afb639f6b0c3bc5bb24f5fdd0a5a7d567781",
+  "requests, small set": "17e9062988871f31e33487be569452555b8dda1e69838e38e727cbd32164f39a",
+  "code": {
+   "documents/acts.py": "7e1896901a4082e5e524466ca0f9baef76f1f1ca49ff3837bf80f531f6aac878",
+   "documents/ask.py": "e3353bc61dccc3368fca9d43902c7c529cab0f0a508bf7d5d829655d2925191a",
+   "documents/clauses.py": "345d3fdef2ea6f2970820b2dc6178ac981459b9c5264f12e2cf058a9d9152307",
+   "documents/consistency.py": "9d0b2c884218e4942ea29b284041f88e16983c6c0d1131d5f50c122ac2bfced5",
+   "documents/contracts.py": "dbd5f89bb0a96c579a5c12102570309c914b066159d86edb86441016c444dcd8",
+   "documents/goods.py": "21c1952ddaf42d0ffe0e9fb7ca848d83697d2c1ce7f1c92735097a3c4892fa77",
+   "documents/grader.py": "f3f5466a06397b071d557d27371efac8775d07ce57e291b6b711b31d60959f41",
+   "documents/invoices.py": "dcc20c265d2c64ab6cf86dc3079d41ad2dca1d8ef6031ad7aa6f4e2482ca13c4",
+   "documents/letters.py": "ecff905ae826d0dcbbcbefa5fe38eb02fe2648d9247dea44367d90470f066c83",
+   "documents/names.py": "cd39b5a6a4de4493e72a587b8d9dbac2e36b23e7e1cccf735039e040b0397eb7",
+   "documents/noise.py": "4768a8322ab34399ae23e244b04eacbc54171927fb72970ea723c75ea2c010d7",
+   "documents/offers.py": "e319a853fdf84f9741f42a6026294be65ca3658269fce8490ae859c05fa9f8ad",
+   "documents/papers.py": "142befc90364f49a2b145fc506e90583b76bad3b151f6f471fd4e02bd1783927",
+   "documents/patterns.py": "cf708acbc06bacb0640da1d16ef716f20ae91e13744781c17b94efc8fc3a037b",
+   "documents/practice.py": "a199ddd18d1617570fb73ec75e360eaf4980acefc154303ca9981564cbe08a99",
+   "documents/prompts.py": "f63d413300a5072c2a4cffed3684850eccc03aa16bcf3e172c206f8ac44b0f24",
+   "documents/report.py": "eb64fa503097f6b3eae30653529c40729ef4e42e6db43030d45d9424046ab6c9",
+   "documents/selftest.py": "9fc2971ad61c2ef6d104078ceb90136b17b842307f1d342d96128e60204b90af",
+   "documents/sheet.py": "91f1609b7b625d1952be2bd00b5e8958f1bfd7b96b9b6252343227fa7d6d7388",
+   "documents/tables.py": "399b90d4599826d296027b18d070a07ca28a1d36a999573a564c47a64deebdfb",
+   "documents/uk.py": "84c424ad1f73e43a646d2fd3676d7e68ac35b9ef22b6d4d66c5b4bbe5f9ca273",
+   "documents/values.py": "c23c161e1890c5277a27b322a8a3837c166c7c054991c872eb494757e745012b",
+   "kit/backend.py": "587a5192ffcac3514da2b2236d8a70514e82d70f86bdc9e86843968b28d51648",
+   "kit/busy.py": "059cd74e8242f81376453973accc7aefdabaa526bc2c1fb3b0a8b1e07011b6a1",
+   "kit/energy.py": "08832f0e42010aa02cadf949ba4558c80b30f4c52446c7e5b17c26f41ea942dd",
+   "kit/pins.py": "48dfd767a49b9942de087bfbb3d6278c994bd0ebf703ef2119a8cbcb59625b4d",
+   "kit/start.py": "847be65a89bdc4c2844314dae075a7d123ef0c9b302f1ad86f5ab87905e146a5",
+   "kit/stats.py": "17a108bfa4721e12e10f68ceaff85c9ca17e5404d6cf9d66553ba7c78c490e7c",
+   "measure.py": "54cc552fcff2b2dac4e500e9f01b3834d60bc7eca32c6e8b013bc6668d7f3710"
+  },
+  "models": {
+   "Gemma 4 E2B": {
+    "file": "gemma-4-E2B_q4_0-it.gguf",
+    "sha256": "fa401b55b07ee70a54c6dae3903c783a6e65064312529ea57175cb5f8dec6634"
+   },
+   "Gemma 4 E4B": {
+    "file": "gemma-4-E4B_q4_0-it.gguf",
+    "sha256": "676c35070db6dbe52f93e9c864ee0fba4eddea94b9c875d9cb10daff453fbaee"
+   },
+   "Gemma 4 12B": {
+    "file": "gemma-4-12b-it-qat-q4_0.gguf",
+    "sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b"
+   },
+   "Gemma 4 26B A4B": {
+    "file": "gemma-4-26B_q4_0-it.gguf",
+    "sha256": "3eca3b8f6d7baf218a7dd6bba5fb59a56ee25fe2d567b6f5f589b4f697eca51d"
+   },
+   "Gemma 4 31B": {
+    "file": "gemma-4-31B_q4_0-it.gguf",
+    "sha256": "179cfb99212709597eae5929112cfca677e1bbf566178b479ae1da0c4772874b"
+   },
+   "Lapa 0.1.2 12B": {
+    "file": "lapa-v0.1.2-instruct-Q4_K_M.gguf",
+    "sha256": "7d97b7f45c71f68ea1b6dade484b9c60ffaed8b5345ea4ea37b112c4660e1862"
+   },
+   "MamayLM 2.0 12B": {
+    "file": "MamayLM-Gemma-3-12B-IT-v2.0-Q4_K_M.gguf",
+    "sha256": "aeb8e3676b5af63e84bd9ecbd0e705ab252f44f749d34baab1ee511e786b2863"
+   },
+   "MamayLM 2.0 27B": {
+    "file": "MamayLM-Gemma-3-27B-IT-v2.0-Q4_K_M.gguf",
+    "sha256": "7677fe7e2df27d18f4223c61e536332899bb403ec56e2e2201c150b1e7ff76d7"
+   },
+   "Qwen4 35B A3B": {
+    "file": "Qwen4-35B-A3B-Q4_K_M.gguf",
+    "sha256": "f471cd0986419792f35f7f8459f710490375c91eec7960a3a72bbde8fd50b88b"
+   }
+  },
+  "settings": {
+   "context": 8192,
+   "server options": [
+    "--cache-ram",
+    "0",
+    "--reasoning",
+    "off",
+    "--reasoning-budget",
+    "0",
+    "--threads",
+    "2"
+   ],
+   "temperature": 0.0,
+   "seed": 1,
+   "requests at a time": 1
+  },
+  "program": {
+   "llama.cpp": [
+    "version: 1.2.0-dev (build 13435, commit 0c93da0d7)",
+    "built with Clang 22.1.8 for Windows x86_64"
+   ],
+   "sha256": "5112dd775d8689f0fb4383c5353db9ac1e652ef98639b82b508fc306df721c4e"
+  }
  }
 }
