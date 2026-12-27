@@ -1,4 +1,11 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/hero-phone.jpg">
+  <img src="docs/hero.jpg" width="100%" alt="LUNKO Open Measures. Which open model reads Ukrainian business papers right? Results you can repeat with one command.">
+</picture>
+
 # Open measures
+
+[Results](#what-came-out-so-far) · [Repeat it](#repeat-it) · [Add your model](#repeat-it) · [Limits](#before-you-trust-it) · [The plan](PLAN.md)
 
 Two questions that people ask before they give their work to a language model, measured so that a stranger can repeat them
 with one command on an ordinary computer.
@@ -29,7 +36,7 @@ patterns that was written from ten practice papers of other forms.
 None of the three can be left alone with papers. The program reads the values best and misses almost half of the contradictions; E4B lets
 little through because it stops three papers of four. The lead of the program over E4B may be chance (p = 0.15), that of E4B over
 E2B is not (p = 0.001). By the rule of the plan E4B goes on to the full set with all five requests, E2B with `fields` only. The
-whole report: `results/documents/REPORT.md`.
+whole report: [`results/documents/REPORT.md`](results/documents/REPORT.md).
 
 * Half of these papers contradict themselves on purpose. In an ordinary pile few do, so the shares of hidden errors do not carry over.
 * Missing: time and energy (this computer was busy with other work, 9 of 120 questions were quiet), the blind check after the run
@@ -100,15 +107,15 @@ only invented papers belong there. For the price put the operator's own bill int
 
 | | |
 |---|---|
-| `PLAN.md` | questions, bars and guesses, committed before the first request to any model |
-| `DEVIATIONS.md` | everything decided after the plan, with the time and the reason |
-| `pins.json` | fingerprints of papers, questions, days, programs and models; what was frozen before the practice stands apart |
-| `RUNS.md` | every start of a scored run, also the ones that broke off |
-| `documents/` | measure A: the makers of the five kinds of papers, the damage, the grader, the free checks, a program that reads without a model |
-| `permissions/` | measure B: the page of rules in two languages, the toy office, the days, both programs that give the labels |
+| [`PLAN.md`](PLAN.md) | questions, bars and guesses, committed before the first request to any model |
+| [`DEVIATIONS.md`](DEVIATIONS.md) | everything decided after the plan, with the time and the reason |
+| [`pins.json`](pins.json) | fingerprints of papers, questions, days, programs and models; what was frozen before the practice stands apart |
+| [`RUNS.md`](RUNS.md) | every start of a scored run, also the ones that broke off |
+| [`documents/`](documents/) | measure A: the makers of the five kinds of papers, the damage, the grader, the free checks, a program that reads without a model |
+| [`permissions/`](permissions/) | measure B: the page of rules in two languages, the toy office, the days, both programs that give the labels |
 | `permissions/LONG-DAYS.md`, `permissions/TAKEN-BACK.md` | the two probes: question, bars, what came out and what it does not show |
-| `kit/` | what both measures share: asking a model, energy, statistics, fingerprints |
-| `results/` | every answer of every scored run, word for word, and the reports |
+| [`kit/`](kit/) | what both measures share: asking a model, energy, statistics, fingerprints |
+| [`results/`](results/) | every answer of every scored run, word for word, and the reports |
 
 ## Before you trust it
 
@@ -120,4 +127,7 @@ only invented papers belong there. For the price put the operator's own bill int
 * For rules like the ones in measure B use a program, not a language model. We ask models only to learn how far one can rely
   on them where no program exists.
 
-The code is under the Apache License 2.0 (`LICENSE`), papers, days, records and texts under CC BY 4.0 (`LICENSE-DATA.md`).
+The code is under the Apache License 2.0 ([`LICENSE`](LICENSE)), papers, days, records and texts under CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)). The name LUNKO, the mark
+and the pictures are not part of either: see [TRADEMARKS.md](TRADEMARKS.md).
+
+Made by [LUNKO LABS](https://github.com/lunko-app). Questions: [hello@lunko.ai](mailto:hello@lunko.ai).
